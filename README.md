@@ -17,10 +17,6 @@ Today I lead a product engineering team and work hands-on across architecture, d
 
 [![TypeScript, JavaScript, Python, React, Next.js, Node.js, PostgreSQL, AWS, Git and GitHub Actions](https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,postgres,aws,git,githubactions&perline=10)](https://skillicons.dev)
 
-## GitHub activity
-
-[![Live GitHub activity statistics](https://github-stats-extended.vercel.app/api?username=hasanzaibak&theme=github_dark&hide_border=true&hide_rank=true&hide=stars,issues)](https://github.com/stats-organization/github-stats-extended)
-
 ## Selected work
 
 [Personal portfolio](https://hasanzaibak.pages.dev/) — built with Next.js and TypeScript, with static deployment on Cloudflare. [Source code](https://github.com/hasanzaibak/my-portfolio)
