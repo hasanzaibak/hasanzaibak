@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246" role="img" aria-labelledby="title desc">
+<title id="title">Public repository languages</title>
+<desc id="desc">Python: 98.4%, TypeScript: 0.8%, CSS: 0.7%, JavaScript: 0.1%</desc>
+<rect width="760" height="246" rx="12" fill="#102632"/>
+<g font-family="Arial, sans-serif" fill="#f0f6fa">
+<text x="28" y="35" font-size="23" font-weight="700">Public repository languages</text>
+<text x="28" y="60" font-size="14" fill="#b4ccd3">Share of code bytes · active, original public repositories</text>
+<circle cx="35" cy="90" r="5" fill="#3776ab"/>
+<text x="49" y="95" font-size="16">Python</text>
+<rect x="205" y="82" width="410" height="12" rx="6" fill="#294450"/>
+<rect x="205" y="82" width="403.44" height="12" rx="6" fill="#3776ab"/>
+<text x="728" y="95" font-size="16" text-anchor="end">98.4%</text>
+<circle cx="35" cy="122" r="5" fill="#3178c6"/>
+<text x="49" y="127" font-size="16">TypeScript</text>
+<rect x="205" y="114" width="410" height="12" rx="6" fill="#294450"/>
+<rect x="205" y="114" width="3.18" height="12" rx="6" fill="#3178c6"/>
+<text x="728" y="127" font-size="16" text-anchor="end">0.8%</text>
+<circle cx="35" cy="154" r="5" fill="#a56bdc"/>
+<text x="49" y="159" font-size="16">CSS</text>
+<rect x="205" y="146" width="410" height="12" rx="6" fill="#294450"/>
+<rect x="205" y="146" width="2.98" height="12" rx="6" fill="#a56bdc"/>
+<text x="728" y="159" font-size="16" text-anchor="end">0.7%</text>
+<circle cx="35" cy="186" r="5" fill="#edcf50"/>
+<text x="49" y="191" font-size="16">JavaScript</text>
+<rect x="205" y="178" width="410" height="12" rx="6" fill="#294450"/>
+<rect x="205" y="178" width="1.00" height="12" rx="6" fill="#edcf50"/>
+<text x="728" y="191" font-size="16" text-anchor="end">0.1%</text>
+</g></svg>
