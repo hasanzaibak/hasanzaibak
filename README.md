@@ -2,7 +2,7 @@
 
 **Senior Software Engineer & Tech Lead** · São Paulo, Brazil
 
-I build software that simplifies complex business operations. At Shopee, I developed systems that processed millions of deals daily, including bulk data ingestion, validation and asynchronous processing.
+I build software that simplifies complex business operations. My work includes scalable applications, data pipelines and automation for high-volume operations.
 
 Today I lead a product engineering team and work hands-on across architecture, development and production delivery.
 
