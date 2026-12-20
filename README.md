@@ -13,11 +13,13 @@ Today I lead a product engineering team and work hands-on across architecture, d
 - **System design:** performance, reliability, asynchronous processing and progressive delivery
 - **Engineering productivity:** automated testing, CI/CD and AI-assisted development workflows
 
-## Languages
+## Technology stack
 
-![GitHub public repository language statistics](languages.svg)
+[![TypeScript, JavaScript, Python, React, Next.js, Node.js, PostgreSQL, AWS, Git and GitHub Actions](https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,postgres,aws,git,githubactions&perline=10)](https://skillicons.dev)
 
-The chart reflects publicly available code by size.
+## GitHub activity
+
+[![Live GitHub activity statistics](https://github-stats-extended.vercel.app/api?username=hasanzaibak&theme=github_dark&hide_border=true&hide_rank=true&hide=stars,issues)](https://github.com/stats-organization/github-stats-extended)
 
 ## Selected work
 
