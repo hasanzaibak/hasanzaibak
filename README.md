@@ -1,21 +1,24 @@
 # Hasan Zaibak
 
-**Senior Software Engineer & Tech Lead** · São Paulo, Brazil · [Portfolio](https://hasanzaibak.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/alzaibak/)
+**Senior Software Engineer & Tech Lead** · São Paulo, Brazil
 
-I like turning a workflow that lives in a spreadsheet into a system people can rely on. At Shopee, that meant building a platform that processed millions of deals a day, from bulk uploads through validation and publication.
+I build software that simplifies complex business operations. At Shopee, I developed systems that processed millions of deals daily, including bulk data ingestion, validation and asynchronous processing.
 
-Today I lead a product engineering team and still write code across the stack. I work mostly with **TypeScript, React, Node.js, Python and PostgreSQL**.
+Today I lead a product engineering team and work hands-on across architecture, development and production delivery.
 
-## [jzpack](https://github.com/hasanzaibak/jzpack) · How much is a smaller archive worth?
+## Engineering interests
 
-I built a Python library that groups JSON records by schema, encodes each column, and compresses the result with Zstandard. One design constraint I care about is keeping a missing field distinct from an explicit `null`.
+- **Full-stack development:** TypeScript, React, Next.js and Node.js
+- **Data engineering:** Python, PostgreSQL, ETL and enterprise integrations
+- **System design:** performance, reliability, asynchronous processing and progressive delivery
+- **Engineering productivity:** automated testing, CI/CD and AI-assisted development workflows
 
-[![jzpack 0.5.7 benchmark on 623 USGS earthquake records. Level 1 produced 49,158 bytes in 3.177 ms, level 3 produced 46,419 bytes in 3.272 ms, and level 9 produced 42,629 bytes in 4.600 ms. Times are median encode times.](earthquakes.png)](https://github.com/hasanzaibak/jzpack/blob/main/BENCHMARKS.md#eleventh-wave-held-out-realistic-compression-level-frontier)
+## Selected work
 
-On this dataset, moving from level 3 to 9 saved **3,790 bytes** and took **41% longer** to encode. I'd use level 3 for frequent writes and test level 9 for archives that get stored once and downloaded many times.
+[Personal portfolio](https://hasanzaibak.pages.dev/) — built with Next.js and TypeScript, with static deployment on Cloudflare. [Source code](https://github.com/hasanzaibak/my-portfolio)
 
-[Source](https://github.com/hasanzaibak/jzpack/tree/main/jzpack) · [Format specification](https://github.com/hasanzaibak/jzpack/blob/main/FORMAT.md) · [Benchmark methodology](https://github.com/hasanzaibak/jzpack/blob/main/BENCHMARKS.md#eleventh-wave-held-out-realistic-compression-level-frontier) · [Raw measurements](https://github.com/hasanzaibak/jzpack/blob/main/benchmarks/results/compression-level-heldout-realistic-20261005.json)
+[Writing maintainable Python code](https://www.linkedin.com/pulse/writing-maintainable-python-code-structure-errors-hasan-zaibak-ubjdf/) — practical approaches to project structure, error handling and documentation.
 
-## Elsewhere
+Outside engineering, I enjoy reading, writing and exploring philosophy.
 
-I wrote about [structuring Python projects and handling errors](https://www.linkedin.com/pulse/writing-maintainable-python-code-structure-errors-hasan-zaibak-ubjdf/). Outside engineering, I read and write about philosophy.
+[Website](https://hasanzaibak.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/alzaibak/)
